@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Bhavya ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ background:#650b19;
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:25px 12px;
+ color:#34251c;
+ font-family:'Caveat',cursive;
+ overflow-x:hidden;
+}
+
+.scene{
+ width:min(94vw,430px);
+ perspective:1800px;
+}
+
+.book{
+ width:100%;
+ height:610px;
+ position:relative;
+ transform-style:preserve-3d;
+ background:#171313;
+ border:9px solid #211b19;
+ border-radius:7px 15px 15px 7px;
+ box-shadow:0 20px 60px #17030b99, inset 5px 0 8px #000;
+}
+
+.book:before{
+ content:"";
+ position:absolute;
+ inset:12px;
+ border:1px solid #9b7959;
+ pointer-events:none;
+ z-index:20;
+}
+
+.page{
+ position:absolute;
+ inset:13px;
+ padding:30px 23px;
+ background:
+ radial-gradient(ellipse at 20% 15%,#b69a7440,transparent 35%),
+ radial-gradient(ellipse at 85% 80%,#9d805344,transparent 40%),
+ repeating-linear-gradient(0deg,#f3e6ca,#f3e6ca 2px,#eee0c3 3px);
+ border:1px solid #b9a17c;
+ transform-origin:left center;
+ transform-style:preserve-3d;
+ transition:transform 1s cubic-bezier(.2,.75,.2,1);
+ overflow:hidden;
+ backface-visibility:hidden;
+}
+
+.page:after{
+ content:"";
+ position:absolute;
+ inset:8px;
+ border:1px dashed #9c8061;
+ pointer-events:none;
+}
+
+.page.flipped{
+ transform:rotateY(-180deg);
+}
+
+.page-content{
+ height:100%;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ position:relative;
+ z-index:2;
+}
+
+.eyebrow{
+ font-size:17px;
+ letter-spacing:3px;
+ color:#795b43;
+ text-transform:uppercase;
+}
+
+h1{
+ font-family:'Playfair Display',serif;
+ font-size:39px;
+ font-weight:500;
+ line-height:1.2;
+ margin:15px 0;
+}
+
+h2{
+ font-family:'Playfair Display',serif;
+ font-size:25px;
+ font-weight:500;
+ margin-bottom:15px;
+}
+
+p{
+ font-size:21px;
+ line-height:1.45;
+ margin:7px 0;
+}
+
+.small{font-size:17px;color:#775b43}
+.heart{font-size:34px;margin:12px}
+.flower{font-size:28px;margin:12px}
+
+.photo{
+ width:190px;
+ height:220px;
+ background:#fffaf0;
+ padding:10px 10px 28px;
+ box-shadow:2px 5px 13px #45352c55;
+ transform:rotate(-3deg);
+ margin:15px auto;
+}
+
+.photo img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+}
+
+.photo-placeholder{
+ width:100%;
+ height:100%;
+ background:#e6d7bb;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:18px;
+ color:#826b50;
+}
+
+.tape{
+ position:absolute;
+ width:80px;
+ height:22px;
+ background:#c5a87a99;
+ top:8px;
+ left:50%;
+ transform:translateX(-50%) rotate(-4deg);
+ z-index:5;
+}
+
+.note{
+ background:#e5d3ae;
+ padding:12px;
+ margin:13px 0;
+ transform:rotate(1deg);
+ box-shadow:2px 3px 7px #0002;
+ font-size:20px;
+}
+
+.controls{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin-top:22px;
+ color:#f6e9d7;
+ font-family:Arial,sans-serif;
+}
+
+button{
+ border:1px solid #c8a77f;
+ background:#24191a;
+ color:#f4e4cf;
+ padding:12px 20px;
+ border-radius:4px;
+ font-size:14px;
+ cursor:pointer;
+}
+
+button:disabled{opacity:.35}
+#counter{font-size:13px;letter-spacing:2px}
+
+@media(max-height:720px){
+ .book{height:540px}
+ .page{padding:23px 18px}
+ p{font-size:19px}
+ h1{font-size:34px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+ <div class="book" id="book">
+
+  <section class="page" style="z-index:10">
+   <div class="page-content">
+    <div class="eyebrow">A little something for you</div>
+    <div class="flower">✿ ♡ ✿</div>
+    <h1>For Bhavya</h1>
+    <p>A little book filled with<br>memories, feelings & love.</p>
+    <div class="heart">🎀</div>
+    <p class="small">Made with lots of love ♡</p>
+   </div>
+  </section>
+
+  <section class="page" style="z-index:9">
+   <div class="page-content">
+    <div class="eyebrow">Chapter One</div>
+    <h1>HAPPY BIRTHDAY!</h1>
+    <div class="heart">🎂</div>
+    <p>To someone who deserves<br>all the beautiful things in life.</p>
+    <div class="flower">𓍢ִ໋🌷͙֒</div>
+    <p class="small">This little scrapbook is all yours.</p>
+   </div>
+  </section>
+
+  <section class="page" style="z-index:8">
+   <div class="page-content">
+    <div class="eyebrow">Little memories</div>
+    <h2>Some moments are special ♡</h2>
+    <div class="photo">
+     <div class="photo-placeholder">Your photo here 📸</div>
+    </div>
+    <p>Because even the smallest memories<br>can mean the most.</p>
+    <div class="small">♡ A memory worth keeping ♡</div>
+   </div>
+  </section>
+
+  <section class="page" style="z-index:7">
+   <div class="page-content">
+    <div class="eyebrow">A little reminder</div>
+    <h2>Dear Bhavya,</h2>
+    <p>Some people make ordinary days feel a little more special, and you are one of those people.</p>
+    <p>Maybe words will never be enough to explain how much your presence matters, but still, here's me trying.</p>
+    <div class="heart">🦋</div>
+   </div>
+  </section>
+
+  <section class="page" style="z-index:6">
+   <div class="page-content">
+    <div class="eyebrow">A letter for you</div>
+    <h2>Listen, birthday girl...</h2>
+    <p>I hope you never forget how special you are. I hope life gives you countless reasons to smile, beautiful surprises, and moments that make your heart genuinely happy.</p>
+    <p>May all those little dreams you secretly wish for slowly find their way to you.</p>
+   </div>
+  </section>
+
+  <section class="page" style="z-index:5">
+   <div class="page-content">
+    <div class="eyebrow">From my heart</div>
+    <h2>One more thing...</h2>
+    <p>Thank you for being you. For the laughs, the random conversations, the silly moments and all the little things that become memories without us even noticing.</p>
+    <p>I wish this new year of your life brings you happiness that stays, friendships that feel genuine and opportunities that make you proud.</p>
+   </div>
+  </section>
+
+  <section class="page" style="z-index:4">
+   <div class="page-content">
+    <div class="eyebrow">Your special day</div>
+    <h1>Keep shining ✨</h1>
+    <p>Never stop being the person you are. Keep laughing loudly, dreaming big and collecting beautiful memories.</p>
+    <div class="flower">🌷 🎀 🌷</div>
+    <div class="note">You deserve all the happiness in the world ♡</div>
+   </div>
+  </section>
+
+  <section class="page" style="z-index:3">
+   <div class="page-content">
+    <div class="eyebrow">The last page</div>
+    <h1>With lots of love ♡</h1>
+    <p>Once again, happiest birthday Bhavya!</p>
+    <div class="heart">💌</div>
+    <p>Here's to another year of beautiful memories.</p>
+    <div class="small">End of this little scrapbook...</div>
+   </div>
+  </section>
+
+ </div>
+
+ <div class="controls">
+  <button id="prev" onclick="turn(-1)" disabled>← Back</button>
+  <span id="counter">01 / 08</span>
+  <button id="next" onclick="turn(1)">Next →</button>
+ </div>
+</div>
+
+<script>
+const pages = [...document.querySelectorAll('.page')];
+let current = 0;
+
+function update(){
+ document.getElementById('prev').disabled = current === 0;
+ document.getElementById('next').disabled = current === pages.length;
+ document.getElementById('counter').textContent =
+ String(Math.min(current+1,pages.length)).padStart(2,'0')
+ + ' / ' + String(pages.length).padStart(2,'0');
+}
+
+function turn(direction){
+ if(direction===1 && current<pages.length){
+  pages[current].classList.add('flipped');
+  current++;
+ }else if(direction===-1 && current>0){
+  current--;
+  pages[current].classList.remove('flipped');
+ }
+ update();
+}
+
+update();
+</script>
+
+</body>
+                                  </html>
+                                  
